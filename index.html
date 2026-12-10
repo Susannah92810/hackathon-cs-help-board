@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Help Board</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>CS Help Board</h1>
+        <p>Post your computer science questions and get help from other students.</p>
+    </header>
+    <div class = "OpenRequests">
+
+    </div>
+    <div class = "InProgressRequests">
+
+    </div>
+    <div class = "ClosedRequests">
+
+    </div>
+    <div class = "IBCSHelpRequests">
+        <h2>Submit a Request</h2>
+        <form id="requestForm">
+            <!--type name and question-->
+            <input type ="text" id="name" name="name" placeholder="Your Name" required>
+            <input type="text" id="question" name="question" placeholder="Your Question" required>
+            <!--submit button-->
+            <button type="submit" onclick = "Submit()">Submit</button>
+        </form>
+    </div>
+    
+
+</body>
+</html>
