@@ -1,13 +1,29 @@
 
 function helper(name, id, response){
-    let name = name;
-    let id = id;
-    let response = response;
+    this.name = name;
+    this.id = id;
+    this.response = response;
+}
+
+function Submit() {
+	nameN = document.getElementById("name").value;
+    Id = document.getElementById("id").value;
+    Response = document.getElementById("responce").value;
+    const h = new helper(nameN,Id,response);
 }
 
 function displayQuestion(){
     const course = ["IB CS", "General CS", "Robotics"];
     const helpTypes = ["Troubleshooting", "Understanding Concept"];
+
+    
+      
+    
+    
+    
+    
+    
+    
     /*const INITIAL_REQUESTS = [
   {
     id: 201,
