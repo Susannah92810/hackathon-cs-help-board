@@ -8,7 +8,7 @@ function helper(name, id, response){
 function displayQuestion(){
     const course = ["IB CS", "General CS", "Robotics"];
     const helpTypes = ["Troubleshooting", "Understanding Concept"];
-    const INITIAL_REQUESTS = [
+    /*const INITIAL_REQUESTS = [
   {
     id: 201,
     poster: "Elena",
@@ -30,6 +30,6 @@ function displayQuestion(){
     helpers:  [
     ]
   }
-]
+]*/
   }
 
