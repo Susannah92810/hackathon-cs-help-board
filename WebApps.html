@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Apps Help Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="javascript.js" defer></script>
+</head>
+
+<body>
+
+    <div class = "navBar">
+        <h2>Navigation</h2>
+        <ul>
+            <li><a href="index.html">IB CS</a></li>
+            <li><a href="CSA.html">AP CS</a></li>
+            <li><a href = "WebApps.html">Web Apps</a></li>
+        </ul>
+    </div>
+    <header class="header">
+        <h1>Web Apps Help Board</h1>
+        <p>Answer questions and help your fellow students.</p>
+    </header>
+    <div class = "Questions">
+
+    </div>
+
+    <div class = "APCSHelpRequests">
+        <h2>Submit a Responce</h2>
+        <form id="requestForm">
+            <!--type name and question-->
+            <input type ="text" id="name" placeholder="Your Name" required>
+            <br><br>
+            <input type ="text" id="ID" placeholder="Your ID" required>
+            <br><br>
+            <textarea id="responce" rows="5" cols="40" placeholder="Your Responce" required></textarea>
+            <br><br>
+            <!--submit button-->
+            <button type="submit" onclick = "Submit()">Submit</button>
+        </form>
+    </div>
+    
+
+</body>
+</html>

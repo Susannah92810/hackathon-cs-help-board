@@ -1,1 +1,29 @@
-/* hello */
+p {
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* color: 
+butter cup yellow: #FFF282
+dewy blue: #A8C6E7
+sunwashed: #FFEO8A
+cloud puff: #FFF7D6
+morning breeze: #7FA8D6 */
+
+body {
+    background-color: #FFF282;
+}
+
+h1 {
+    color: #7FA8D6;
+}
+
+button {
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: #A8C6E7;
+}
+
+
+
+
+
